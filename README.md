@@ -1,74 +1,80 @@
 <div align="right">
-  <img src="https://komarev.com/ghpvc/?username=nabeelaananda&label=views&color=A2D2FF&style=flat-square" alt="views" />
+  <img src="https://komarev.com/ghpvc/?username=nabeelaananda&label=views&color=A2D2FF&style=flat-square" alt="views">
 </div>
 
 <div align="center">
 
 # Hi, Beela here! 🦋
-### Accounting Student | Data Science Enthusiast | Aspiring Analyst
+### Accounting student working with data and AI
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nabila_Ananda-A2D2FF?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nabilaanandafauzi)
-[![GitHub](https://img.shields.io/badge/GitHub-nabeelaananda-A2D2FF?style=flat-square&logo=github&logoColor=white)](https://github.com/nabeelaananda)
-</div>
-
----
-
-### 👩🏻‍🎓 About Me
-- 🎓 **Education**: Accounting at **Universitas Padjadjaran**, Class of 2023.
-- 🎯 **Goal**: Transitioning into the world of **Data Science & Analytics**.
-- 📍 **Based In**: Indonesia 🇮🇩 
-- 🌍 **Aspiration**: Bridging Accounting with Data Analytics, Sustainability Reporting, and Social Impact.
-
----
-
-### 🚀 Featured Projects
-- [cli-ai-chatbot](https://github.com/nabeelaananda/cli-ai-chatbot) — Python CLI application for continuous AI conversations using the Mimo API
-- [python-library-system](https://github.com/nabeelaananda/python-library-system) — My 7th Project. A foundational Python project demonstrating Object-Oriented Programming (OOP) principles throu[...]  
-- [finance-transaction-analyzer-python](https://github.com/nabeelaananda/finance-transaction-analyzer-python) — My 6th Project. A Python CLI application to analyze cash flow, calculate averages,[...]  
-- [star-wars-api-fetcher](https://github.com/nabeelaananda/star-wars-api-fetcher) — A simple Python script to fetch and explore Star Wars data using a REST API. My 5th Python learning project!
-- [python-ascii-card-deck](https://github.com/nabeelaananda/python-ascii-card-deck) — An interactive Python command-line program to simulate creating, shuffling, and drawing a deck of cards with[...]  
-- [interactive-food-order-python](https://github.com/nabeelaananda/interactive-food-order-python) — My 3rd Python project: A terminal-based restaurant menu app demonstrating functions, loops, an[...]  
----
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=nabeelaananda&show_icons=true&theme=transparent&hide_border=true&title_color=A2D2FF&icon_color=A2D2FF&text_color=555555" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nabeelaananda&layout=compact&theme=transparent&hide_border=true&title_color=A2D2FF&text_color=555555" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=nabeelaananda&theme=transparent&hide_border=true&stroke=A2D2FF&ring=A2D2FF&fire=A2D2FF&currStreakNum=555555&sideLabels=555555&dates=555555" />
+<a href="https://www.linkedin.com/in/nabilaanandafauzi"><img src="badges/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="https://github.com/nabeelaananda"><img src="badges/github.svg" alt="GitHub" height="28"></a>
 
 </div>
 
----
+### About me
+
+- 🎓 **Education**: Accounting at **Universitas Padjadjaran**, since 2023
+- 🎯 **Goal**: Data analyst or AI work at a **fintech** company
+- 📍 **Based in**: Bandung, Indonesia 🇮🇩, open to remote work worldwide
+- 🌍 **Working on**: AI evaluation, language research, speech data, and web apps built with AI
+- 💬 **Languages**: Indonesian (native), English (professional), Malay (professional)
+
+### Projects
+
+<!-- projects:start -->
+
+<a href="https://github.com/nabeelaananda/finance-transaction-analyzer-python"><img src="badges/card-finance-transaction-analyzer-python.svg" width="205" alt="Finance analyzer: Where the money came from and where it went"></a><a href="https://github.com/nabeelaananda/cli-ai-chatbot"><img src="badges/card-cli-ai-chatbot.svg" width="205" alt="AI chatbot: Talks in the terminal and remembers what you said"></a><a href="https://github.com/nabeelaananda/python-library-system"><img src="badges/card-python-library-system.svg" width="205" alt="Library system: Keeps a catalog and finds a book by its title"></a><a href="https://github.com/nabeelaananda/star-wars-api-fetcher"><img src="badges/card-star-wars-api-fetcher.svg" width="205" alt="Star Wars API: Pulls live data and lists every name"></a>
+
+<details>
+<summary>More projects</summary>
+
+- [**ASCII card deck**](https://github.com/nabeelaananda/python-ascii-card-deck): shuffles 52 cards and draws them as text
+- [**Food order**](https://github.com/nabeelaananda/interactive-food-order-python): takes an order and checks every answer
+- [**To-do list**](https://github.com/nabeelaananda/simple-todo-list-python): adds, removes and shows your tasks
+- [**Rock paper scissors**](https://github.com/nabeelaananda/rock-paper-scissors-python): first to two wins against the computer
+
+</details>
+
+<!-- projects:end -->
+
+### Building now
+
+- **Everyday language AI test**: how ChatGPT, Gemini and Claude handle slang and mixed languages
+- **ATS CV Analyzer**: a web app that scores a CV and suggests edits side by side
+- **Productivity dashboard**: journaling, budgeting, notes and a whiteboard in one place
+- **Try It For Science**: short animated science videos based on recent journal papers
+
+### Experience
+
+<table>
+<tr><th width="190" align="left">When</th><th width="250" align="left">Role</th><th width="410" align="left">What I did</th></tr>
+<tr><td>Dec 2026 – now</td><td><b>Speech Data Annotator</b></td><td>Transcribed and segmented 90 minutes of Indonesian audio</td></tr>
+<tr><td>Oct 2026 – now</td><td><b>Co-investigator</b></td><td>Label and check language data for a university study on AI</td></tr>
+<tr><td>Oct 2026 – now</td><td><b>Bilingual Voice Talent</b></td><td>Submitted 1,970 Indonesian and English recordings</td></tr>
+<tr><td>Oct – Nov 2026</td><td><b>AI Trainer and Evaluator</b></td><td>Rated 50+ AI speech tasks a week, quality score 4.14 out of 5</td></tr>
+<tr><td>Dec 2023 – Feb 2024</td><td><b>Data Entry and Management</b></td><td>Built and ran a database of 15,000+ records on my own</td></tr>
+</table>
+
+<details>
+<summary>More experience and certificates</summary>
+
+- **AI Data Contributor**, Oct 2026 – now: record first-person video of everyday tasks
+- **Freelance Administrative Assistant**, Mar 2024 – now: prepared 150+ documents for 100+ clients
+- **Sales Assistant**, Jun 2022 – Jan 2023: checked stock of 300+ products every day
+- **Certificates**: McKinsey.org Forward Program, Python Development (Mimo), Data Analytics Job Simulation (Deloitte on Forage), Audit Job Simulation (PwC on Forage)
+
+</details>
+
+### Tools
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="badges/tools-data-dark.svg"><img src="badges/tools-data-light.svg" width="205" alt="Data: Python, SQL, pandas, NumPy, Matplotlib, scikit-learn"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="badges/tools-reports-dark.svg"><img src="badges/tools-reports-light.svg" width="205" alt="Reports: Excel, Google Sheets, Power BI, Tableau, Word"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="badges/tools-ai-dark.svg"><img src="badges/tools-ai-light.svg" width="205" alt="AI: ChatGPT, Claude, Gemini API, Copilot, ElevenLabs"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="badges/tools-work-dark.svg"><img src="badges/tools-work-light.svg" width="205" alt="Workspace: Git, VS Code, DataGrip, Jupyter, Google Colab, Notion, Canva, Photoshop"></picture>
+
+### My year on GitHub
+
 <div align="center">
-  
-<img src="https://raw.githubusercontent.com/nabeelaananda/nabeelaananda/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nabeelaananda/nabeelaananda/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/nabeelaananda/nabeelaananda/output/snake-light.svg" width="100%" alt="A snake eating my contribution graph">
+</picture>
 
-</div>
-
----
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-000000?style=flat-square&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-000000?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-000000?style=flat-square&logo=numpy&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-000000?style=flat-square&logo=powerbi&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-000000?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-000000?style=flat-square&logo=tableau&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-000000?style=flat-square&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit_Learn-000000?style=flat-square&logo=scikit-learn&logoColor=white)
-![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-000000?style=flat-square&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-000000?style=flat-square&logo=googlecolab&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/VSCode-000000?style=flat-square&logo=visualstudio&logoColor=white)
-
-</div>
-
----
-
-
-<div align="center">
-  <sub>"Numbers tell a story, I'm just here to translate them into insights." </sub>
 </div>

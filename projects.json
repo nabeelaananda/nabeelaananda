@@ -1,0 +1,54 @@
+{
+  "always_on_top": [
+    "finance-transaction-analyzer-python",
+    "cli-ai-chatbot"
+  ],
+  "never_show": [
+    "test",
+    "psychic-octo-winner",
+    "skills-introduction-to-github",
+    "nabeelaananda.github.io"
+  ],
+  "cards": {
+    "finance-transaction-analyzer-python": {
+      "title": "Finance analyzer",
+      "text": "Where the money came from and where it went",
+      "bars": [749.17, -11.54, -247.58, 981.17, -410.65, 310.60, 563.70, 220.79, -49.85, 308.49, -205.55, 870.64, -881.51, 518.14, -264.66]
+    },
+    "cli-ai-chatbot": {
+      "title": "AI chatbot",
+      "text": "Talks in the terminal and remembers what you said",
+      "lines": ["> hi, i'm beela", "hi beela!", "> what's my name?", "beela"]
+    },
+    "star-wars-api-fetcher": {
+      "title": "Star Wars API",
+      "text": "Pulls live data and lists every name",
+      "lines": ["> planets", "Tatooine", "Alderaan", "Hoth", "Dagobah"]
+    },
+    "python-library-system": {
+      "title": "Library system",
+      "text": "Keeps a catalog and finds a book by its title",
+      "books": ["The Great Gatsby", "1984", "To Kill a Mockingbird"]
+    },
+    "python-ascii-card-deck": {
+      "title": "ASCII card deck",
+      "text": "Shuffles 52 cards and draws them as text",
+      "lines": ["+-------+", "|Q      |", "|       |", "|      Q|", "+-------+"]
+    },
+    "interactive-food-order-python": {
+      "title": "Food order",
+      "text": "Takes an order and checks every answer",
+      "lines": ["> Italian", "Lasagna", "Pepperoni pizza", "> 2", "Success!"]
+    },
+    "simple-todo-list-python": {
+      "title": "To-do list",
+      "text": "Adds, removes and shows your tasks",
+      "lines": ["1) Add Task", "2) Remove Task", "3) View Task", "4) Quit"]
+    },
+    "rock-paper-scissors-python": {
+      "title": "Rock paper scissors",
+      "text": "First to two wins against the computer",
+      "lines": ["> rock", "Computer chose:", "scissors", "You won"]
+    }
+  }
+}
